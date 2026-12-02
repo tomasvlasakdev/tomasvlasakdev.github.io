@@ -9,7 +9,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({ ...home.meta, path: "/" });
 
 export default function HomePage() {
-  const { hero, parish, about, contact } = home;
+  const { hero, about, contact } = home;
   return (
     <>
       <section className="hero">
@@ -24,20 +24,6 @@ export default function HomePage() {
             <Link className="button button--secondary" href={hero.buttons[1].href}>
               {hero.buttons[1].label}
             </Link>
-          </div>
-        </div>
-      </section>
-
-      <section className="section section--warm" aria-labelledby="farnosti-nadpis">
-        <div className="wrap">
-          <div className="card card--feature">
-            <h2 id="farnosti-nadpis">{parish.heading}</h2>
-            <p>{parish.text}</p>
-            <div className="card__footer">
-              <Link className="text-link" href={parish.link.href}>
-                {parish.link.label}
-              </Link>
-            </div>
           </div>
         </div>
       </section>

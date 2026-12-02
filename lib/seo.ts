@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { siteConfig } from "@/site.config";
 
-/** Absolute URL for a site path like "/farnosti/". */
+/** Absolute URL for a site path like "/o-mne/". */
 export function absoluteUrl(path: string): string {
   return siteConfig.url + path;
 }
@@ -9,7 +9,7 @@ export function absoluteUrl(path: string): string {
 type PageMetaInput = {
   title: string;
   description: string;
-  /** Route path with trailing slash, e.g. "/farnosti/". */
+  /** Route path with trailing slash, e.g. "/o-mne/". */
   path: string;
   noindex?: boolean;
 };

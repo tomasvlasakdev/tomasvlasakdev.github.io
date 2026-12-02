@@ -25,19 +25,9 @@ export const siteConfig = {
   profiles: ["https://github.com/tomasvlasakdev", "https://www.linkedin.com/in/tomas-vlasak"],
 
   person: {
-    jobTitle: "Vývojář webů pro farnosti",
+    jobTitle: "Student a vývojář webů",
     // TODO(owner): absolute URL of a photo of me (e.g. "https://tomasvlasak.dev/images/tomas.jpg"). Empty → left out of the structured data.
     photoUrl: "",
-  },
-
-  /** false → "Cena" (block B); true → "Ceník" (block A). Numbers live in content/cs/farnosti-prices.ts. */
-  showPrices: false,
-  /** Only has an effect when showPrices is true. */
-  foundingOffer: false,
-
-  parish: {
-    // The demo parish site (repo farnost-demo on Cloudflare Pages). Empty → every demo button and link is hidden.
-    demoUrl: "https://farnost.tomasvlasak.dev",
   },
 
   // TODO(owner): fill in after registering the trade (živnost). Empty → nothing is rendered.

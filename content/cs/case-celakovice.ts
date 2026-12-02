@@ -42,13 +42,6 @@ export const caseCelakovice = typeset({
         "Jsem jediný vývojář: návrh, programování, obsah i nasazení. Na webu jsem strávil přes 100 hodin a vytvořil jsem ho pro farnost zdarma.",
       ],
     },
-    {
-      heading: "Co dál",
-      paragraphs: [
-        "Teď z webu dělám stavebnici pro další farnosti: jeden základ, čtyři vzhledy a nastavení v jednom souboru.",
-      ],
-      link: { label: "Weby pro farnosti", href: "/farnosti/" },
-    },
   ],
   screenshots: {
     heading: "Ukázky",

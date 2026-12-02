@@ -1,5 +1,4 @@
 import { home } from "@/content/cs/home";
-import { farnosti } from "@/content/cs/farnosti";
 import { absoluteUrl } from "@/lib/seo";
 import { siteConfig } from "@/site.config";
 
@@ -11,7 +10,6 @@ import { siteConfig } from "@/site.config";
 const ids = {
   person: absoluteUrl("/#person"),
   website: absoluteUrl("/#website"),
-  service: absoluteUrl("/farnosti/#service"),
 };
 
 const person = {
@@ -52,16 +50,5 @@ export const structuredData: Record<string, object> = {
         mainEntity: { "@id": ids.person },
       },
     ],
-  },
-  "/farnosti/": {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "@id": ids.service,
-    name: farnosti.schema.name,
-    serviceType: farnosti.schema.serviceType,
-    description: farnosti.meta.description,
-    url: absoluteUrl("/farnosti/"),
-    areaServed: { "@type": "Country", name: farnosti.schema.areaServed },
-    provider: { "@type": "Person", "@id": ids.person, name: siteConfig.name, url: absoluteUrl("/") },
   },
 };
