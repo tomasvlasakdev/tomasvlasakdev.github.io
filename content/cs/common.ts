@@ -6,8 +6,6 @@ export const common = typeset({
   siteTitle: "Tomáš Vlasák",
   monogram: "TV",
   nav: [
-    { label: "Farnosti", href: "/farnosti/" },
-    { label: "Ukázkový web", href: siteConfig.parish.demoUrl },
     { label: "Projekty", href: "/projekty/" },
     { label: "O mně", href: "/o-mne/" },
     { label: "CV", href: "/cv/" },
@@ -20,7 +18,6 @@ export const common = typeset({
       { label: "LinkedIn", href: siteConfig.links.linkedin },
       { label: "Ochrana soukromí", href: "/ochrana-soukromi/" },
     ],
-    sentence: "Stavím také weby pro malé spolky a firmy. Pokud nějaký potřebujete, ozvěte se mi.",
   },
   // UI labels not in the copy brief (short, functional).
   ui: {

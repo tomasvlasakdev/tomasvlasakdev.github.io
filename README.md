@@ -1,6 +1,6 @@
 # tomasvlasak.dev
 
-Personal site of Tomáš Vlasák: websites for Catholic parishes first, portfolio second. Czech only for now.
+Personal site of Tomáš Vlasák: projects and CV. Czech only for now.
 
 Static Next.js (`output: 'export'`), TypeScript, plain CSS. No backend, no cookies, no third-party scripts, self-hosted fonts.
 
@@ -20,26 +20,15 @@ npm run check        # type-check, build, link check, axe
 
 | What | Where |
 |---|---|
-| Settings: e-mail, price switch, demo URL, IČO, CV PDF path | `site.config.ts` |
+| Settings: e-mail, IČO, CV PDF path | `site.config.ts` |
 | All copy, one file per page | `content/cs/*.ts` |
-| Price numbers (and only there) | `content/cs/farnosti-prices.ts` |
 | Czech typography (non-breaking spaces, quotes, dashes, dates) | `lib/typography.ts`, applied by `typeset()` in every content file |
-| `/farnosti` components and styles (self-contained) | `features/farnosti/` |
 | Shared components | `components/` |
 | Design tokens and global styles | `app/globals.css` |
 | Fonts (Zilla Slab, Source Sans 3, subset to Latin + Czech) | `assets/fonts/` |
 | Source images → AVIF/WebP | `assets/images/` → `npm run images` → `public/images/` |
 
 Components read text only from `content/cs/`. An English version can go in `content/en/` later.
-
-### Price switch
-
-In `site.config.ts`:
-
-```ts
-showPrices: false,     // false → "Cena" block; true → "Ceník" with the price tables
-foundingOffer: false,  // only has an effect when showPrices is true
-```
 
 ### CV PDF
 

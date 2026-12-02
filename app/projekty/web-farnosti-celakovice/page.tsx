@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { caseCelakovice as c } from "@/content/cs/case-celakovice";
 import { pageMetadata } from "@/lib/seo";
 import { siteConfig } from "@/site.config";
@@ -34,11 +33,6 @@ export default function CaseStudyPage() {
                   <li key={li}>{li}</li>
                 ))}
               </ul>
-            )}
-            {"link" in s && s.link && (
-              <Link className="text-link" href={s.link.href}>
-                {s.link.label}
-              </Link>
             )}
           </section>
         ))}

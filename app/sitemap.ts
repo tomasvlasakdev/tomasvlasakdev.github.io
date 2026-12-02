@@ -9,7 +9,6 @@ export const dynamic = "force-static";
 // /cv is noindex and therefore left out.
 const routes: Record<string, string[]> = {
   "/": ["app/page.tsx", "content/cs/home.ts", "content/cs/projects.ts"],
-  "/farnosti/": ["app/farnosti", "features/farnosti", "content/cs/farnosti.ts", "content/cs/farnosti-prices.ts"],
   "/projekty/": ["app/projekty/page.tsx", "content/cs/projekty.ts", "content/cs/projects.ts"],
   "/projekty/web-farnosti-celakovice/": ["app/projekty/web-farnosti-celakovice", "content/cs/case-celakovice.ts", "public/images"],
   "/o-mne/": ["app/o-mne", "content/cs/o-mne.ts"],
@@ -32,6 +31,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: absoluteUrl(path),
     lastModified: lastCommitDate(files),
     changeFrequency: "monthly",
-    priority: path === "/" || path === "/farnosti/" ? 1 : 0.6,
+    priority: path === "/" ? 1 : 0.6,
   }));
 }

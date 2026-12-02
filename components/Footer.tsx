@@ -18,7 +18,6 @@ export function Footer() {
             ))}
           </ul>
         </div>
-        <p>{footer.sentence}</p>
         <LegalLine legal={siteConfig.legal} />
       </div>
     </footer>
