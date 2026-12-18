@@ -4,7 +4,7 @@ export const caseCelakovice = typeset({
   meta: {
     title: "Web farnosti Čelákovice | Tomáš Vlasák",
     description:
-      "Případová studie: farní web s bohoslužbami, ohlášky, kalendářem a formulářem na mešní úmysly. Jediný vývojář, Next.js, testováno s farníky.",
+      "Případová studie: farní web s bohoslužbami, ohlášky, kalendářem a formulářem na mešní úmysly. Jediný vývojář, Next.js.",
   },
   heading: "Web farnosti Čelákovice",
   facts: [
@@ -28,12 +28,6 @@ export const caseCelakovice = typeset({
         "Formulář na mešní úmysly, který posílá zprávu do farní kanceláře.",
         "Liturgický kalendář počítaný přímo v prohlížeči.",
         "Úpravy obsahu v prohlížeči, i z telefonu.",
-      ],
-    },
-    {
-      heading: "Jak jsem ho ověřoval",
-      paragraphs: [
-        "Uživatelské testování probíhalo s třemi farníky a knězem. Jejich připomínky jsem opravil před spuštěním.",
       ],
     },
     {
