@@ -35,11 +35,6 @@ export const siteConfig = {
     ico: "",
     registerNote: "",
   },
-
-  cv: {
-    /** Path under public/. The download button appears only if this file exists at build time. */
-    pdf: "/cv/Tomas-Vlasak-CV-dev-cs.pdf",
-  },
 } as const;
 
 export type SiteConfig = typeof siteConfig;

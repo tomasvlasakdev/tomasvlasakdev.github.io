@@ -1,6 +1,6 @@
 # tomasvlasak.dev
 
-Personal site of Tomáš Vlasák: projects and CV. Czech only for now.
+Personal site of Tomáš Vlasák: projects. Czech only for now.
 
 Static Next.js (`output: 'export'`), TypeScript, plain CSS. No backend, no cookies, no third-party scripts, self-hosted fonts.
 
@@ -20,7 +20,7 @@ npm run check        # type-check, build, link check, axe
 
 | What | Where |
 |---|---|
-| Settings: e-mail, IČO, CV PDF path | `site.config.ts` |
+| Settings: e-mail, IČO | `site.config.ts` |
 | All copy, one file per page | `content/cs/*.ts` |
 | Czech typography (non-breaking spaces, quotes, dashes, dates) | `lib/typography.ts`, applied by `typeset()` in every content file |
 | Shared components | `components/` |
@@ -29,10 +29,6 @@ npm run check        # type-check, build, link check, axe
 | Source images → AVIF/WebP | `assets/images/` → `npm run images` → `public/images/` |
 
 Components read text only from `content/cs/`. An English version can go in `content/en/` later.
-
-### CV PDF
-
-Put the developer CV at `public/cv/Tomas-Vlasak-CV-dev-cs.pdf`. The download button on `/cv` appears only if that file exists at build time.
 
 ### Things still to fill in
 

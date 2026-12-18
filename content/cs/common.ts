@@ -8,7 +8,6 @@ export const common = typeset({
   nav: [
     { label: "Projekty", href: "/projekty/" },
     { label: "O mně", href: "/o-mne/" },
-    { label: "CV", href: "/cv/" },
     { label: "Kontakt", href: "/kontakt/" },
   ],
   footer: {

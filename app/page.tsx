@@ -21,9 +21,6 @@ export default function HomePage() {
             <Link className="button" href={hero.buttons[0].href}>
               {hero.buttons[0].label}
             </Link>
-            <Link className="button button--secondary" href={hero.buttons[1].href}>
-              {hero.buttons[1].label}
-            </Link>
           </div>
         </div>
       </section>

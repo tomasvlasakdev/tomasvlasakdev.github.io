@@ -25,7 +25,6 @@ const page = (target) => `<!doctype html>
 for (const lang of legacyLangs) {
   for (const [from, to] of [
     [`${lang}/`, "/"],
-    [`${lang}/cv/`, "/cv/"],
   ]) {
     const dir = path.join(out, from);
     await mkdir(dir, { recursive: true });

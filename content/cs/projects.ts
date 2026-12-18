@@ -13,7 +13,7 @@ export const projects: Project[] = typeset([
   {
     id: "web-farnosti-celakovice",
     title: "Web farnosti Čelákovice",
-    text: "Kompletní farní web: bohoslužby, ohlášky, kalendář propojený s Google Kalendářem, formulář na mešní úmysly a liturgický kalendář. Vytvořil jsem ho sám a farnost ho používá.",
+    text: "Kompletní farní web: bohoslužby, ohlášky, kalendář propojený s Google Kalendářem, formulář na mešní úmysly a liturgický kalendář.",
     tags: ["Next.js", "TypeScript", "Tailwind CSS", "Sveltia CMS"],
     link: { label: "Přečíst případovou studii", href: "/projekty/web-farnosti-celakovice/" },
   },

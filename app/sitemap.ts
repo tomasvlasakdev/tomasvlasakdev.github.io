@@ -6,7 +6,6 @@ export const dynamic = "force-static";
 
 // Every indexable page and the files its content comes from. lastmod is the date of the
 // last commit that touched them (CI checks out the full history for this).
-// /cv is noindex and therefore left out.
 const routes: Record<string, string[]> = {
   "/": ["app/page.tsx", "content/cs/home.ts", "content/cs/projects.ts"],
   "/projekty/": ["app/projekty/page.tsx", "content/cs/projekty.ts", "content/cs/projects.ts"],
