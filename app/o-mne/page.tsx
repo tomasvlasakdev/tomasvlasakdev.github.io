@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { oMne } from "@/content/cs/o-mne";
 import { pageMetadata } from "@/lib/seo";
 import { siteConfig } from "@/site.config";
@@ -15,18 +14,6 @@ export default function OMnePage() {
       {oMne.paragraphs.map((p) => (
         <p key={p}>{p}</p>
       ))}
-      <h2 className="visually-hidden">{oMne.factsLabel}</h2>
-      <dl className="facts" style={{ marginBlock: "var(--space-4)" }}>
-        {oMne.facts.map((f) => (
-          <div key={f.label}>
-            <dt>{f.label}</dt>
-            <dd>{f.value}</dd>
-          </div>
-        ))}
-      </dl>
-      <Link className="button button--secondary" href={oMne.link.href}>
-        {oMne.link.label}
-      </Link>
     </div>
   );
 
